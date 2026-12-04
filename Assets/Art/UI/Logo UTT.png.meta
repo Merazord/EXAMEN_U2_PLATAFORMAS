@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: d39c3600a695b4d4c9c52610905d917f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6344056779298753857
+    second: Logo UTT_0
+  - first:
+      213: 8665225612632631188
+    second: Logo UTT_1
+  - first:
+      213: 4151965016386204659
+    second: Logo UTT_2
+  - first:
+      213: 8906138510475932320
+    second: Logo UTT_3
+  - first:
+      213: -8528844494553414972
+    second: Logo UTT_4
+  - first:
+      213: 703121176648841260
+    second: Logo UTT_5
+  - first:
+      213: -4833833699538059539
+    second: Logo UTT_6
+  - first:
+      213: 3921741039215208956
+    second: Logo UTT_7
+  - first:
+      213: -1100557213062229348
+    second: Logo UTT_8
+  - first:
+      213: -7517787104543167916
+    second: Logo UTT_9
+  - first:
+      213: -1540798626263558591
+    second: Logo UTT_10
+  - first:
+      213: -3937354895586203174
+    second: Logo UTT_11
+  - first:
+      213: 1723085572943995806
+    second: Logo UTT_12
+  - first:
+      213: 6250533358687490796
+    second: Logo UTT_13
+  - first:
+      213: -393616556676930801
+    second: Logo UTT_14
+  - first:
+      213: 6416745877963617779
+    second: Logo UTT_15
+  - first:
+      213: 8288688572782998837
+    second: Logo UTT_16
+  - first:
+      213: -2824978421267703238
+    second: Logo UTT_17
+  - first:
+      213: 2620177202768422176
+    second: Logo UTT_18
+  - first:
+      213: -3514316737208350694
+    second: Logo UTT_19
+  - first:
+      213: 8952707356078866432
+    second: Logo UTT_20
+  - first:
+      213: -7044795137364782686
+    second: Logo UTT_21
+  - first:
+      213: -2195435067868070912
+    second: Logo UTT_22
+  - first:
+      213: -7097502121456971857
+    second: Logo UTT_23
+  - first:
+      213: 2943243999267497658
+    second: Logo UTT_24
+  - first:
+      213: -7585134232348602618
+    second: Logo UTT_25
+  - first:
+      213: 8332632566670220263
+    second: Logo UTT_26
+  - first:
+      213: -8659358753539319417
+    second: Logo UTT_27
+  - first:
+      213: 442098853535489100
+    second: Logo UTT_28
+  - first:
+      213: -6651531679451992665
+    second: Logo UTT_29
+  - first:
+      213: 3911295099185530626
+    second: Logo UTT_30
+  - first:
+      213: -3638148709735000922
+    second: Logo UTT_31
+  - first:
+      213: -7857332497165272116
+    second: Logo UTT_32
+  - first:
+      213: 3667629486556301827
+    second: Logo UTT_33
+  - first:
+      213: 5343700406081047575
+    second: Logo UTT_34
+  - first:
+      213: -3806849709882899409
+    second: Logo UTT_35
+  - first:
+      213: -6196560792600354139
+    second: Logo UTT_36
+  - first:
+      213: -159974921232664347
+    second: Logo UTT_37
+  - first:
+      213: -642600685701521622
+    second: Logo UTT_38
+  - first:
+      213: 4950080647791160575
+    second: Logo UTT_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Logo UTT_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 107
+        width: 438
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb23df2b8f165f7a0800000000000000
+      internalID: -6344056779298753857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_1
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 107
+        width: 427
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497a59bc8c0114870800000000000000
+      internalID: 8665225612632631188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_2
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 107
+        width: 425
+        height: 362
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f37c813f2ebe9930800000000000000
+      internalID: 4151965016386204659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 18
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a2385dd9c5f89b70800000000000000
+      internalID: 8906138510475932320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_4
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 60
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c20995be1573a980800000000000000
+      internalID: -8528844494553414972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_5
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 60
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2875302cfcf1c900800000000000000
+      internalID: 703121176648841260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_6
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 17
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deeb8bb6cd5caecb0800000000000000
+      internalID: -4833833699538059539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_7
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 18
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf96e7762b2dc6630800000000000000
+      internalID: 3921741039215208956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_8
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 18
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c929e64bb090ab0f0800000000000000
+      internalID: -1100557213062229348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_9
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 18
+        width: 20
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a21b895747ba790800000000000000
+      internalID: -7517787104543167916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_10
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 59
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146962b10dbfd9ae0800000000000000
+      internalID: -1540798626263558591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_11
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 60
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad960fd5594bb59c0800000000000000
+      internalID: -3937354895586203174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_12
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 18
+        width: 39
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e936de40331a9e710800000000000000
+      internalID: 1723085572943995806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_13
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 18
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce21c4519fa5eb650800000000000000
+      internalID: 6250533358687490796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_14
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 69
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f032f81c3d7998af0800000000000000
+      internalID: -393616556676930801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_15
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 69
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f539fde06cdc0950800000000000000
+      internalID: 6416745877963617779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 18
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535f1927756570370800000000000000
+      internalID: 8288688572782998837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_17
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 18
+        width: 17
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ad13ed719abc8d0800000000000000
+      internalID: -2824978421267703238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_18
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 18
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025a69b984dbc5420800000000000000
+      internalID: 2620177202768422176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_19
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 18
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a188c721c83aa3fc0800000000000000
+      internalID: -3514316737208350694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 18
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0008b1928e76e3c70800000000000000
+      internalID: 8952707356078866432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_21
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 18
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a119f1c52cdb3e90800000000000000
+      internalID: -7044795137364782686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_22
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 18
+        width: 17
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cb94c007f3881e0800000000000000
+      internalID: -2195435067868070912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_23
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 18
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafc9f9bc6b908d90800000000000000
+      internalID: -7097502121456971857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_24
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 18
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6a3a7c2d088d820800000000000000
+      internalID: 2943243999267497658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_25
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 18
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fc43b7a903cb690800000000000000
+      internalID: -7585134232348602618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_26
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 18
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebda34db2573a370800000000000000
+      internalID: 8332632566670220263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_27
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 18
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7899e98c717c3d780800000000000000
+      internalID: -8659358753539319417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_28
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 17
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c1790a096a22600800000000000000
+      internalID: 442098853535489100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_29
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 3
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ada10acd2301b3a0800000000000000
+      internalID: -6651531679451992665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_30
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 18
+        width: 17
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2070ea67b26b74630800000000000000
+      internalID: 3911295099185530626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_31
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 18
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a413343603b28dc0800000000000000
+      internalID: -3638148709735000922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_32
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 17
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbb45849b525f290800000000000000
+      internalID: -7857332497165272116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_33
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 18
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30acfe9069906e230800000000000000
+      internalID: 3667629486556301827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_34
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 18
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c429a0533a82a40800000000000000
+      internalID: 5343700406081047575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_35
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 0
+        width: 33
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f248121cb5a5b2bc0800000000000000
+      internalID: -3806849709882899409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_36
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 17
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a261f73ac4610aa0800000000000000
+      internalID: -6196560792600354139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_37
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 17
+        width: 45
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8b4fe18a7a7cdf0800000000000000
+      internalID: -159974921232664347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_38
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 18
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f965cb4160517f0800000000000000
+      internalID: -642600685701521622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Logo UTT_39
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 17
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffca02d5f1832b440800000000000000
+      internalID: 4950080647791160575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Logo UTT_0: -6344056779298753857
+      Logo UTT_1: 8665225612632631188
+      Logo UTT_10: -1540798626263558591
+      Logo UTT_11: -3937354895586203174
+      Logo UTT_12: 1723085572943995806
+      Logo UTT_13: 6250533358687490796
+      Logo UTT_14: -393616556676930801
+      Logo UTT_15: 6416745877963617779
+      Logo UTT_16: 8288688572782998837
+      Logo UTT_17: -2824978421267703238
+      Logo UTT_18: 2620177202768422176
+      Logo UTT_19: -3514316737208350694
+      Logo UTT_2: 4151965016386204659
+      Logo UTT_20: 8952707356078866432
+      Logo UTT_21: -7044795137364782686
+      Logo UTT_22: -2195435067868070912
+      Logo UTT_23: -7097502121456971857
+      Logo UTT_24: 2943243999267497658
+      Logo UTT_25: -7585134232348602618
+      Logo UTT_26: 8332632566670220263
+      Logo UTT_27: -8659358753539319417
+      Logo UTT_28: 442098853535489100
+      Logo UTT_29: -6651531679451992665
+      Logo UTT_3: 8906138510475932320
+      Logo UTT_30: 3911295099185530626
+      Logo UTT_31: -3638148709735000922
+      Logo UTT_32: -7857332497165272116
+      Logo UTT_33: 3667629486556301827
+      Logo UTT_34: 5343700406081047575
+      Logo UTT_35: -3806849709882899409
+      Logo UTT_36: -6196560792600354139
+      Logo UTT_37: -159974921232664347
+      Logo UTT_38: -642600685701521622
+      Logo UTT_39: 4950080647791160575
+      Logo UTT_4: -8528844494553414972
+      Logo UTT_5: 703121176648841260
+      Logo UTT_6: -4833833699538059539
+      Logo UTT_7: 3921741039215208956
+      Logo UTT_8: -1100557213062229348
+      Logo UTT_9: -7517787104543167916
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

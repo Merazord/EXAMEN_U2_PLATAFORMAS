@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 1c6f7e9266ce1c9438625898588df1f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3542849354904284580
+    second: Appearing (96x96) Mapa_0
+  - first:
+      213: 1346781314993121592
+    second: Appearing (96x96) Mapa_1
+  - first:
+      213: -7339674263465889339
+    second: Appearing (96x96) Mapa_2
+  - first:
+      213: -3147459104335477893
+    second: Appearing (96x96) Mapa_3
+  - first:
+      213: 7810850106558724041
+    second: Appearing (96x96) Mapa_4
+  - first:
+      213: 7300560461541161708
+    second: Appearing (96x96) Mapa_5
+  - first:
+      213: 6568789208624664218
+    second: Appearing (96x96) Mapa_6
+  - first:
+      213: -2059876081800564949
+    second: Appearing (96x96) Mapa_7
+  - first:
+      213: -6294300629213732404
+    second: Appearing (96x96) Mapa_8
+  - first:
+      213: -4089078256747993643
+    second: Appearing (96x96) Mapa_9
+  - first:
+      213: -2070236952606527850
+    second: Appearing (96x96) Mapa_10
+  - first:
+      213: 5535863643666047516
+    second: Appearing (96x96) Mapa_11
+  - first:
+      213: -5624398344254678480
+    second: Appearing (96x96) Mapa_12
+  - first:
+      213: -7206538603830470197
+    second: Appearing (96x96) Mapa_13
+  - first:
+      213: 2735522929192849533
+    second: Appearing (96x96) Mapa_14
+  - first:
+      213: 1809037031183072396
+    second: Appearing (96x96) Mapa_15
+  - first:
+      213: 2573296449740480397
+    second: Appearing (96x96) Mapa_16
+  - first:
+      213: -6440005556316655679
+    second: Appearing (96x96) Mapa_17
+  - first:
+      213: -2509253692374120016
+    second: Appearing (96x96) Mapa_18
+  - first:
+      213: 2472404673724383608
+    second: Appearing (96x96) Mapa_19
+  - first:
+      213: -5771345353743584108
+    second: Appearing (96x96) Mapa_20
+  - first:
+      213: 7730287798844651532
+    second: Appearing (96x96) Mapa_21
+  - first:
+      213: -441601383124828640
+    second: Appearing (96x96) Mapa_22
+  - first:
+      213: -8777705149252512920
+    second: Appearing (96x96) Mapa_23
+  - first:
+      213: 7172789762399785748
+    second: Appearing (96x96) Mapa_24
+  - first:
+      213: -7162679584996777976
+    second: Appearing (96x96) Mapa_25
+  - first:
+      213: 4319076732249223134
+    second: Appearing (96x96) Mapa_26
+  - first:
+      213: -2996907386502504955
+    second: Appearing (96x96) Mapa_27
+  - first:
+      213: 4237871516967031553
+    second: Appearing (96x96) Mapa_28
+  - first:
+      213: 1359248098349889909
+    second: Appearing (96x96) Mapa_29
+  - first:
+      213: -7756239199169715235
+    second: Appearing (96x96) Mapa_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 78
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c525534584545dec0800000000000000
+      internalID: -3542849354904284580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 89
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8396c4e687ab0b210800000000000000
+      internalID: 1346781314993121592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_2
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 78
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1f907052d342a90800000000000000
+      internalID: -7339674263465889339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_3
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 83
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73c30dde9af154d0800000000000000
+      internalID: -3147459104335477893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_4
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 73
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7314bc9c6b56c60800000000000000
+      internalID: 7810850106558724041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_5
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 73
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea3c6b4f0dc05560800000000000000
+      internalID: 7300560461541161708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_6
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 64
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e0e787bf6092b50800000000000000
+      internalID: 6568789208624664218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_7
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 74
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f24f60e99d963e0800000000000000
+      internalID: -2059876081800564949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1a2362de626a8a0800000000000000
+      internalID: -6294300629213732404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d523c78dfca047c0800000000000000
+      internalID: -4089078256747993643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 45
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e200fc57a0543e0800000000000000
+      internalID: -2070236952606527850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 45
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12e6b557a653dc40800000000000000
+      internalID: 5535863643666047516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_12
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 45
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a9767518f12f1b0800000000000000
+      internalID: -5624398344254678480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_13
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 45
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc99b8a525b3dfb90800000000000000
+      internalID: -7206538603830470197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_14
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 45
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70d9755c9786f520800000000000000
+      internalID: 2735522929192849533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_15
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 28
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cb13d589dfa1910800000000000000
+      internalID: 1809037031183072396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_16
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 48
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f1e84bc7f26b320800000000000000
+      internalID: 2573296449740480397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_17
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf2430311180a6a0800000000000000
+      internalID: -6440005556316655679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_18
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 32
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b904b6bf075d2dd0800000000000000
+      internalID: -2509253692374120016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_19
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 39
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8718b5e83febf4220800000000000000
+      internalID: 2472404673724383608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_20
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 31
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494330a8aff08efa0800000000000000
+      internalID: -5771345353743584108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_21
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 31
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08fba5dbcf774b60800000000000000
+      internalID: 7730287798844651532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_22
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 6
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ef58ab1ed1fd9f0800000000000000
+      internalID: -441601383124828640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_23
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 6
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863dfab4ca35f2680800000000000000
+      internalID: -8777705149252512920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_24
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 11
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413d56c294eda8360800000000000000
+      internalID: 7172789762399785748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_25
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 11
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8002350fddc099c90800000000000000
+      internalID: -7162679584996777976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_26
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 18
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfae5f876170fb30800000000000000
+      internalID: 4319076732249223134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_27
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 13
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e16ca3c98d866d0800000000000000
+      internalID: -2996907386502504955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_28
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 18
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103d09401b1ffca30800000000000000
+      internalID: 4237871516967031553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_29
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 0
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57935cf91f40dd210800000000000000
+      internalID: 1359248098349889909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Appearing (96x96) Mapa_30
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 5
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3678cea8d4c5490800000000000000
+      internalID: -7756239199169715235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Appearing (96x96) Mapa_0: -3542849354904284580
+      Appearing (96x96) Mapa_1: 1346781314993121592
+      Appearing (96x96) Mapa_10: -2070236952606527850
+      Appearing (96x96) Mapa_11: 5535863643666047516
+      Appearing (96x96) Mapa_12: -5624398344254678480
+      Appearing (96x96) Mapa_13: -7206538603830470197
+      Appearing (96x96) Mapa_14: 2735522929192849533
+      Appearing (96x96) Mapa_15: 1809037031183072396
+      Appearing (96x96) Mapa_16: 2573296449740480397
+      Appearing (96x96) Mapa_17: -6440005556316655679
+      Appearing (96x96) Mapa_18: -2509253692374120016
+      Appearing (96x96) Mapa_19: 2472404673724383608
+      Appearing (96x96) Mapa_2: -7339674263465889339
+      Appearing (96x96) Mapa_20: -5771345353743584108
+      Appearing (96x96) Mapa_21: 7730287798844651532
+      Appearing (96x96) Mapa_22: -441601383124828640
+      Appearing (96x96) Mapa_23: -8777705149252512920
+      Appearing (96x96) Mapa_24: 7172789762399785748
+      Appearing (96x96) Mapa_25: -7162679584996777976
+      Appearing (96x96) Mapa_26: 4319076732249223134
+      Appearing (96x96) Mapa_27: -2996907386502504955
+      Appearing (96x96) Mapa_28: 4237871516967031553
+      Appearing (96x96) Mapa_29: 1359248098349889909
+      Appearing (96x96) Mapa_3: -3147459104335477893
+      Appearing (96x96) Mapa_30: -7756239199169715235
+      Appearing (96x96) Mapa_4: 7810850106558724041
+      Appearing (96x96) Mapa_5: 7300560461541161708
+      Appearing (96x96) Mapa_6: 6568789208624664218
+      Appearing (96x96) Mapa_7: -2059876081800564949
+      Appearing (96x96) Mapa_8: -6294300629213732404
+      Appearing (96x96) Mapa_9: -4089078256747993643
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
